@@ -1,0 +1,123 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+:root {
+  --text-color: #0d1526;
+  --page-bg: #eaeef6;
+  --reveal-bg: #f6f8fd;
+  --navy: #0a1024;
+  --sky-soft: #cfe0ff;
+  --white: #ffffff;
+  --cobalt: #1c3578;
+  --azure: #4d8dff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--page-bg);
+  color: var(--text-color);
+}
+
+h1 {
+  max-width: min(75vw, 800px);
+  font-size: clamp(2.75rem, 7vw, 6.5rem);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+p {
+
+  max-width: 35rem;
+
+  font-size: 1.1rem;
+
+  line-height: 1.5;
+  text-align: center;
+}
+
+section {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.intro {
+  background-color: var(--page-bg);
+}
+
+.outro {
+  background-color: var(--reveal-bg);
+}
+
+.pinned {
+  background-color: var(--page-bg);
+  z-index: 1;
+  overflow: hidden;
+}
+
+.reveal-layers {
+
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.reveal-layers circle:nth-child(1) {
+  fill: var(--navy);
+}
+
+.reveal-layers circle:nth-child(2) {
+  fill: var(--sky-soft);
+}
+
+.reveal-layers circle:nth-child(3) {
+  fill: var(--white);
+}
+
+.reveal-layers circle:nth-child(4) {
+  fill: var(--cobalt);
+}
+
+.reveal-layers circle:nth-child(5) {
+  fill: var(--sky-soft);
+}
+
+.reveal-layers circle:nth-child(6) {
+  fill: var(--azure);
+}
+
+.reveal-layers circle:nth-child(7) {
+  fill: var(--reveal-bg);
+}
+
+.reveal {
+
+  justify-content: flex-start;
+  padding-top: 20svh;
+  background-color: var(--reveal-bg);
+  clip-path: circle(0px at 50% 100%);
+  will-change: clip-path;
+  z-index: 2;
+}
+
+.reveal h1 span {
+  display: block;
+  color: var(--azure);
+}
