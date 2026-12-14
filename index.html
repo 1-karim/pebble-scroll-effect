@@ -8,45 +8,50 @@
   <meta name="description"
     content="DALMA Sublimation crée des vêtements sportifs, tenues personnalisées et textiles imprimés à Bembla, Monastir." />
   <title>Scroll animation - Pebble Effect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="src/style.css" />
 </head>
 
-<body class="font-sans">
-  <section class="intro">
+<body class="bg-page font-sans text-ink">
+  <section class="intro relative flex h-svh w-full flex-col items-center justify-center gap-6 bg-page p-8">
 
-    <h1>Start Here</h1>
+    <h1 class="max-w-[min(75vw,800px)] text-center text-[clamp(2.75rem,7vw,6.5rem)] font-extrabold font-arabic uppercase leading-[0.9] tracking-[-0.02em]">عسلامة</h1>
 
   </section>
 
-  <section class="pinned">
-    <h1>Something Opens Up</h1>
+  <section class="pinned relative z-[1] flex h-svh w-full flex-col items-center justify-center gap-6 overflow-hidden bg-page p-8">
+    <h1 class="max-w-[min(75vw,800px)] text-center text-[clamp(2.75rem,7vw,6.5rem)] font-extrabold uppercase leading-[0.9] tracking-[-0.02em]">Something Opens Up</h1>
 
-    <p>
+    <p class="max-w-[35rem] text-center text-[1.1rem] leading-[1.5]">
 
       As you continue down the page, the space beneath this section begins to
       shift and make room for what comes next. It starts quietly at the bottom
       edge and builds with every scroll until the view opens up completely.
     </p>
 
-    <svg class="reveal-layers" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <circle cx="50%" cy="100%" r="0" />
-      <circle cx="50%" cy="100%" I="0" />
-      <circle cx="50%" cy="100%" r="0" />
+    <svg class="reveal-layers pointer-events-none absolute inset-0 h-full w-full" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle class="fill-navy" cx="50%" cy="100%" r="0" />
+      <circle class="fill-sky-soft" cx="50%" cy="100%" I="0" />
+      <circle class="fill-white" cx="50%" cy="100%" r="0" />
 
-      <circle cx="50%" cy="100%" r="0" />
-      <circle cx="50%" cy="100%" I="0" />
-      <circle cx="50%" cy="100%" I="0" />
-      <circle cx="50%" cy="100%" r="0" />
+      <circle class="fill-cobalt" cx="50%" cy="100%" r="0" />
+      <circle class="fill-sky-soft" cx="50%" cy="100%" I="0" />
+      <circle class="fill-azure" cx="50%" cy="100%" I="0" />
+      <circle class="fill-reveal" cx="50%" cy="100%" r="0" />
 
     </svg>
 
   </section>
 
-  <section class="reveal">
+  <section class="reveal relative z-[2] flex h-svh w-full flex-col items-center justify-start gap-6 bg-reveal p-8 pt-[20svh] [clip-path:circle(0px_at_50%_100%)] [will-change:clip-path]">
 
-    <h1>New <span>Chapter</span></h1>
+    <h1 class="max-w-[min(75vw,800px)] text-center text-[clamp(2.75rem,7vw,6.5rem)] font-extrabold uppercase leading-[0.9] tracking-[-0.02em]">New <span class="block text-azure">Chapter</span></h1>
 
-    <p>
+    <p class="max-w-[35rem] text-center text-[1.1rem] leading-[1.5]">
 
       Everything up to this point was simply the warm-up, setting the stage
       for the part of the page that really matters. This is a clean slate with
@@ -56,8 +61,8 @@
 
   </section>
 
-  <section class="outro">
-    <h1>That's All</h1>
+  <section class="outro relative flex h-svh w-full flex-col items-center justify-center gap-6 bg-reveal p-8">
+    <h1 class="max-w-[min(75vw,800px)] text-center text-[clamp(2.75rem,7vw,6.5rem)] font-extrabold uppercase leading-[0.9] tracking-[-0.02em]">That's All</h1>
   </section>
 
   <script type="module" src="src/main.js"></script>

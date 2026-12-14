@@ -6,9 +6,9 @@ page scrolling to create an animated pebble experience.
 ## Built with
 
 - Vite
+- Tailwind CSS 4
 - GSAP
 - Lenis
-- CSS
 
 ## Run locally
 

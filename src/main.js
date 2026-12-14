@@ -36,7 +36,6 @@ ScrollTrigger.create({
     onUpdate: (self) => {
         const progress = self.progress;
         const outerLayerRadius = outerLayerMaxRadius * progress;
-
         revealLayers.forEach((layer, index) => {
             const layerRadius = Math.max(0, outerLayerRadius - index * layerSpacing);
             layer.setAttribute("r", layerRadius);
